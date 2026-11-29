@@ -16,7 +16,7 @@ fonts: ## Subset the vendored web fonts to the characters used in slides-jp/inde
 pdf: ## Export the slides to slides-jp/slides-jp.pdf with decktape (DECKTAPE_ARGS to change its options)
 	$(MAKE) -C slides-jp slides-jp
 
-# A plain static server: reveal.js's `npm start` (gulp serve) does not start on Node.js 26.
+# A plain static server: the deck needs no build, as slides-jp/vendor/reveal.js is prebuilt.
 serve: ## Serve slides-jp/ at http://localhost:8000 (PORT=, HOST= to change; Ctrl-C to stop)
 	python3 -m http.server $(PORT) --bind $(HOST) --directory slides-jp
 

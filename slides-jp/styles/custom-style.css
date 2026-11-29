@@ -1,11 +1,12 @@
 /*********************************************
  * Watercolor atlas theme for LT slides
  *
- * Built on dist/theme/sky.css: the variables below replace the theme's, and
- * the rules after them restyle the boxes the slides use. The deck is
- * 1280x720 (16:9, set in Reveal.initialize). Every slide is a flex column
- * inside a neat line: the heading sits at the top and the body is centred
- * in the room left above the footer, which index.html adds to each slide.
+ * Built on vendor/reveal.js/dist/theme/sky.css: the variables below replace
+ * the theme's, and the rules after them restyle the boxes the slides use.
+ * The deck is 1280x720 (16:9, set in Reveal.initialize). Every slide is a
+ * flex column inside a neat line: the heading sits at the top and the body
+ * is centred in the room left above the footer, which index.html adds to
+ * each slide.
  *
  * The colours were taken from the title illustration of the talk this
  * theme was made for (Typhoon Krovanh, 2026-11). To match another
