@@ -1,5 +1,5 @@
 # edit this Makefile as necessary for your project
-.PHONY: install fonts pdf serve
+.PHONY: install fonts pdf serve update-reveal
 
 # Where `make serve` listens; override on the command line, e.g. `make serve PORT=8080`.
 # HOST=0.0.0.0 exposes the deck to the local network. These use `=`, not `?=`, so a
@@ -19,3 +19,6 @@ pdf: ## Export the slides to slides-jp/slides-jp.pdf with decktape (DECKTAPE_ARG
 # A plain static server: reveal.js's `npm start` (gulp serve) does not start on Node.js 26.
 serve: ## Serve slides-jp/ at http://localhost:8000 (PORT=, HOST= to change; Ctrl-C to stop)
 	python3 -m http.server $(PORT) --bind $(HOST) --directory slides-jp
+
+update-reveal: ## Vendor reveal.js's dist/ and plugin/ from its npm release into slides-jp/vendor/reveal.js
+	scripts/update-reveal.sh
